@@ -1,2 +1,2 @@
 # Proyecto en pareja
-Estado inicial del proyecto.
+Cambio realizado desde la rama de mi pareja.
